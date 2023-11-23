@@ -5,10 +5,14 @@
 * Fix link to walkthrough on root page to point to walkthrough direct link. 
 * Fix caching of "active row" in table.
 
+## Testing
+* Add test coverage for entire application.
+
 # v1.2.0
 ## Features
 * Auto select user's timezone for display.
 * Create form to select timezone display
+* Show all visits from the visiting IP address.
 
 ## Other
 * Create an automatic deployment with CI/CD.
