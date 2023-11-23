@@ -1,8 +1,14 @@
+# v1.0.1
 ## Front End
 * Fix h2 to stay on a single line. 
   * The font size should be smaller for mobile device size. It looks bad. 
 * Fix link to walkthrough on root page to point to walkthrough direct link. 
 * Fix caching of "active row" in table.
+
+# v1.2.0
+## Features
+* Auto select user's timezone for display.
+* Create form to select timezone display
 
 ## Other
 * Create an automatic deployment with CI/CD.
